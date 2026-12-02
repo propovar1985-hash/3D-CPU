@@ -1,1 +1,10 @@
-{"name":"MASTER 3D RELIEF","short_name":"3D RELIEF","start_url":"./index.html","display":"standalone","background_color":"#0b1220","theme_color":"#111827","description":"Создание 3D-рельефов для ЧПУ"}
+{
+  "name":"MASTER 3D RELIEF",
+  "short_name":"3D RELIEF",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#0b111b",
+  "theme_color":"#101722",
+  "orientation":"any",
+  "icons":[]
+}
